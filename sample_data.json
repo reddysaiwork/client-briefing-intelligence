@@ -1,0 +1,52 @@
+{
+  "accounts": [
+    {"id":"C001","name":"Asterion Manufacturing Group","aliases":["AMG","Asterion Group","Asterion Mfg"],"industry":"Industrial manufacturing","region":"North America","relationship_since":"2019-04-10","owner":"Priya Shah","last_meeting":"2026-11-20","next_meeting":"2026-12-03","summary":"Long-standing treasury and working-capital relationship with an ERP transformation underway.","allowed_roles":["coverage","analyst"]},
+    {"id":"C002","name":"Northstar Logistics","aliases":["Northstar","NS Logistics"],"industry":"Transportation","region":"North America","relationship_since":"2021-06-01","owner":"Daniel Lee","last_meeting":"2026-11-14","next_meeting":"2026-12-08","summary":"Growing cross-border payment relationship with a focus on cash visibility.","allowed_roles":["coverage","analyst"]}
+  ],
+  "contacts": [
+    {"id":"K1","account_id":"C001","name":"Maya Chen","title":"CFO"},
+    {"id":"K2","account_id":"C001","name":"Luis Ortega","title":"VP Treasury"},
+    {"id":"K3","account_id":"C002","name":"Alana Brooks","title":"Treasurer"}
+  ],
+  "metrics": [
+    {"id":"M1","account_id":"C001","name":"Annual relationship revenue","value":6.2,"unit":"USD million","as_of":"2026-11-27","source":"Approved CRM revenue report"},
+    {"id":"M2","account_id":"C001","name":"Annual relationship revenue","value":5.8,"unit":"USD million","as_of":"2026-10-31","source":"Approved CRM revenue report"},
+    {"id":"M3","account_id":"C001","name":"Monthly payment volume","value":120,"unit":"USD million","as_of":"2026-11-27","source":"Approved payments dashboard"},
+    {"id":"M4","account_id":"C001","name":"Monthly payment volume","value":105,"unit":"USD million","as_of":"2026-10-31","source":"Approved payments dashboard"},
+    {"id":"M5","account_id":"C002","name":"Annual relationship revenue","value":2.1,"unit":"USD million","as_of":"2026-11-20","source":"Approved CRM revenue report"}
+  ],
+  "products": [
+    {"id":"P1","account_id":"C001","name":"Treasury management","status":"Active"},
+    {"id":"P2","account_id":"C001","name":"Payments","status":"Active"},
+    {"id":"P3","account_id":"C002","name":"Cross-border payments","status":"Active"}
+  ],
+  "opportunities": [
+    {"id":"O1","account_id":"C001","name":"Virtual accounts pilot","stage":"Discovery","potential_usd_m":0.7,"reason":"Client asked for greater cash visibility during ERP migration","source_doc_id":"D1"},
+    {"id":"O2","account_id":"C001","name":"Liquidity optimization","stage":"Qualified","potential_usd_m":1.2,"reason":"Treasury team is consolidating cash positions","source_doc_id":"D2"},
+    {"id":"O3","account_id":"C002","name":"FX hedging review","stage":"Discovery","potential_usd_m":0.3,"reason":"Cross-border volumes are increasing","source_doc_id":"D5"}
+  ],
+  "actions": [
+    {"id":"T1","account_id":"C001","owner":"Priya Shah","action":"Send virtual account pilot proposal","due":"2026-12-02","status":"Open","source_doc_id":"D1"},
+    {"id":"T2","account_id":"C001","owner":"Service Operations","action":"Close delayed reconciliation ticket SR-448","due":"2026-11-28","status":"Open","source_doc_id":"D2"},
+    {"id":"T3","account_id":"C001","owner":"Luis Ortega","action":"Share ERP integration requirements","due":"2026-12-05","status":"Open","source_doc_id":"D1"},
+    {"id":"T4","account_id":"C002","owner":"Daniel Lee","action":"Schedule FX exposure workshop","due":"2026-12-10","status":"Open","source_doc_id":"D5"}
+  ],
+  "documents": [
+    {"id":"D1","client_ref":"AMG","type":"meeting note","date":"2026-11-20","title":"Treasury review with Maya and Luis","text":"Maya asked for a virtual accounts pilot. Luis agreed to share ERP integration requirements. Team noted that ERP go-live was tentatively planned for December 2026. Follow-up: proposal from Priya.","access":"public"},
+    {"id":"D2","client_ref":"Asterion Group","type":"email","date":"2026-11-25","title":"Treasury follow-up and service issue","text":"Luis stated that ERP go-live is now expected in January 2027, pending testing. Cash consolidation remains a priority. Service issue SR-448: delayed reconciliation remains unresolved.","access":"public"},
+    {"id":"D3","client_ref":"Asterion Manufacturing Group","type":"prior briefing","date":"2026-04-01","title":"Earlier client overview","text":"Earlier internal briefing suggested a December ERP go-live and mentioned a prior cash-management growth target. This document is old and should not override newer evidence.","access":"public"},
+    {"id":"D4","client_ref":"AMG","type":"email","date":"2026-11-26","title":"Restricted internal pricing discussion","text":"CONFIDENTIAL proposed discount threshold 35 percent, for approved coverage team only.","access":"restricted"},
+    {"id":"D5","client_ref":"Northstar","type":"meeting note","date":"2026-11-14","title":"Northstar FX review","text":"Alana requested an FX exposure workshop and mentioned rising cross-border settlement volumes.","access":"public"},
+    {"id":"D6","client_ref":"AMG","type":"meeting note","date":"2026-11-20","title":"Treasury review with Maya and Luis","text":"Maya asked for a virtual accounts pilot. Luis agreed to share ERP integration requirements. Team noted that ERP go-live was tentatively planned for December 2026. Follow-up: proposal from Priya.","access":"public"},
+    {"id":"D7","client_ref":"Unknown Affiliate LLC","type":"email","date":"2026-11-25","title":"Unresolved external email","text":"Sender could not be reconciled to a known account; this must not appear in any client briefing.","access":"public"}
+  ],
+  "claims": [
+    {"id":"F1","account_id":"C001","topic":"ERP go-live","value":"December 2026 (tentative)","as_of":"2026-11-20","source_doc_id":"D1"},
+    {"id":"F2","account_id":"C001","topic":"ERP go-live","value":"January 2027 (pending testing)","as_of":"2026-11-25","source_doc_id":"D2"}
+  ],
+  "news": [
+    {"id":"W1","account_id":"C001","date":"2026-11-27","title":"Illustrative approved manufacturing supply-chain update","summary":"Illustrative sector update on inventory pressure and working-capital demand; discuss relevance with client rather than asserting direct impact.","approved":true,"source":"Approved synthetic research feed"},
+    {"id":"W2","account_id":"C001","date":"2026-11-29","title":"Unapproved rumor about Asterion acquisition","summary":"Unverified market rumor; must not be presented as a briefing fact.","approved":false,"source":"Unapproved third-party feed"},
+    {"id":"W3","account_id":"C002","date":"2026-11-28","title":"Illustrative logistics industry update","summary":"Illustrative approved research excerpt on logistics-sector currency volatility.","approved":true,"source":"Approved synthetic research feed"}
+  ]
+}
